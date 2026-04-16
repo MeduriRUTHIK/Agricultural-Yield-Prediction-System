@@ -1,0 +1,14 @@
+{
+    "Linear Regression": {
+        "R2": 0.9858,
+        "RMSE": 147.36
+    },
+    "Random Forest": {
+        "R2": 0.9927,
+        "RMSE": 105.14
+    },
+    "XGBoost": {
+        "R2": 0.9026,
+        "RMSE": 385.22
+    }
+}
